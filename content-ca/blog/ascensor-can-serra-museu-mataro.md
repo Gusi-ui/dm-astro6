@@ -2,7 +2,7 @@
 title: 'Dues exposicions pels drets, una mateixa barrera: l’ascensor de Can Serra continua sense funcionar'
 description: 'El Museu de Mataró acull una exposició sobre les pioneres del feminisme, però les persones amb diversitat funcional física no hi poden accedir per un ascensor avariat des de fa dos anys.'
 pubDate: 2026-10-20
-updatedDate: 2026-11-21
+updatedDate: 2026-12-01
 category: 'Denuncia'
 heroImage: 'cloudinary:divermataro/blog/ascensor-can-serra-museu-mataro/can-serra-portada'
 esSlug: 'ascensor-can-serra-museu-mataro'
@@ -85,6 +85,22 @@ No podem afirmar quines són les intencions dels responsables ni per què no s�
 
 **Com és possible que es repeteixi una situació així sense que s’hagi garantit una alternativa accessible?**
 
+## No són només exposicions de tant en tant
+
+Cal explicar bé com és Can Serra, perquè el problema és més gran del que sembla.
+
+L’edifici té diverses plantes. La planta baixa és accessible i acull exposicions gairebé tot l’any. La primera planta també rep exposicions temporals, com les dues que hem esmentat. I a la primera i la segona planta hi ha el que el museu ensenya sempre: l’exposició permanent sobre la història de la ciutat, amb les restes de la Iluro romana.
+
+És a dir, l’ascensor avariat no ens deixa fora d’una mostra de tant en tant. **Ens deixa fora, cada dia de l’any, de la història de la nostra pròpia ciutat.**
+
+Aquestes restes sempre són a l’abast de la ciutadania. De la que pot pujar escales. I en un museu públic no hi hauria d’haver ciutadans de primera i de segona.
+
+### El clos arqueològic de Torre Llauder, tampoc
+
+Passa el mateix en una altra seu del Museu de Mataró, el <a href="https://www.enciclopedia.cat/gran-enciclopedia-catalana/museu-de-mataro" target="_blank" rel="noopener noreferrer">clos arqueològic de Torre Llauder</a>, que conserva les restes d’una vil·la romana. Allà una persona usuària de cadira de rodes no es pot ni tan sols acostar a la porta. Per arribar a les restes cal salvar a peu un desnivell d’escales equivalent a uns dos pisos d’alçada.
+
+No tot el que s’anuncia com a accessible ho és al cent per cent. Hi ha espais culturals de la ciutat que es presenten oberts a tothom i als quals encara els falta adequar-se perquè totes les persones hi puguem entrar.
+
 ## Dues exposicions sobre drets que deixen drets fora
 
 Aquí apareix una contradicció que mereix una reflexió.
@@ -127,6 +143,7 @@ Per això, des de DiverMataró considerem necessari que els responsables del mus
 
 - **Informin sobre l’estat de l’ascensor** i expliquin quines actuacions hi ha previstes per reparar-lo.
 - **Estableixin una alternativa accessible**, com ara traslladar temporalment les exposicions a una planta on tothom pugui accedir.
+- **Revisin l’accessibilitat de totes les seus del museu**, també l’exposició permanent de Can Serra i el clos arqueològic de Torre Llauder, i planifiquin les obres necessàries perquè tothom les pugui visitar.
 - **Actualitzin la informació sobre accessibilitat** perquè les persones visitants sàpiguen amb claredat quins serveis estan realment disponibles.
 - **Escoltin les persones amb diversitat funcional**, perquè som qui vivim directament les conseqüències d’aquestes barreres, com ja van fer els regidors quan [van recórrer amb nosaltres els carrers de Mataró](/blog/paseo-por-mataro-con-los-regidores).
 
