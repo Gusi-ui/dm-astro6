@@ -11,6 +11,8 @@ Promoviendo la Vida Independiente a través de la Asistencia Personal: Una Alter
 
 En la búsqueda de garantizar la inclusión y la autonomía de las personas con discapacidad y personas mayores, la asistencia personal ha surgido como una alternativa innovadora. Puedes profundizar en este tema en nuestra sección de [documentos](/documentos). Centrada en la persona a diferencia de los modelos médicos tradicionales de ayuda domiciliaria o residencial. Este artículo explorará en profundidad el concepto de vida independiente y cómo la asistencia personal puede ser un medio efectivo para empoderar a las personas con discapacidad y personas mayores para vivir de manera autónoma y participativa en la sociedad.
 
+Hasta el 7 de diciembre de 2026, el Espai Mataró Connecta acoge la [exposición fotográfica «Vides Diverses» sobre vida independiente](/blog/dia-internacional-discapacidad-mataro).
+
 <div class="aspect-w-16 aspect-h-9 my-8" style="min-height: 400px;">
   <iframe 
     src="https://www.youtube.com/embed/FJcUVdnuAn0" 

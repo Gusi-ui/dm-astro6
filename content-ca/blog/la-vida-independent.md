@@ -12,6 +12,8 @@ Promovent la vida independent a través de l’assistència personal: una altern
 
 En la recerca de garantir la inclusió i l’autonomia de les persones amb discapacitat i de la gent gran, l’assistència personal ha sorgit com una alternativa innovadora, centrada en la persona, a diferència dels models mèdics tradicionals d’ajuda a domicili o residencial. Pots aprofundir en aquest tema a la nostra secció de [documents](/documentos). Aquest article explora a fons el concepte de vida independent i com l’assistència personal pot ser un mitjà efectiu per apoderar les persones amb discapacitat i la gent gran perquè visquin de manera autònoma i participativa en la societat.
 
+Fins al 7 de desembre del 2026, l'Espai Mataró Connecta acull l'[exposició fotogràfica «Vides Diverses» sobre vida independent](/blog/dia-internacional-discapacidad-mataro).
+
 <div class="aspect-w-16 aspect-h-9 my-8" style="min-height: 400px;">
   <iframe 
     src="https://www.youtube.com/embed/FJcUVdnuAn0" 

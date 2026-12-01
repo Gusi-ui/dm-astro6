@@ -31,6 +31,8 @@ La **Taula d'Accessibilitat de Mataró** és l'espai on l'Ajuntament de Mataró 
 
 A la Taula exposem problemes concrets, escoltem els projectes municipals i proposem millores abans que les obres estiguin fetes. Corregir un plànol és molt més barat que aixecar una vorera acabada de fer.
 
+Pel 3 de desembre del 2026, la Taula impulsa el programa «Mataró, una ciutat de tothom»: te l'expliquem al [programa del Dia Internacional de les Persones amb Discapacitat a Mataró](/blog/dia-internacional-discapacidad-mataro).
+
 ### Com hi participem
 
 Portem a cada reunió el que recollim durant setmanes al carrer: fotos, ubicacions i queixes que ens arriben per WhatsApp o per les xarxes. I hi portem una cosa que ningú més pot aportar: l'experiència diària de moure's per Mataró amb una cadira de rodes, un escúter o un caminador.
