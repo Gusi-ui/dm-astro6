@@ -43,16 +43,15 @@ const switchHref = alternates?.[otherLang];
       <a
         href={localizePath('/', lang)}
         class="group relative flex items-center transition-all duration-300"
+        aria-label={t('site.logoHomeLink')}
       >
         <img
-          src="/logoDiverMataro.png"
-          width="326"
-          height="82"
-          alt=""
-          class="h-12 w-auto md:h-14"
+          src="/brand/divermataro-logo-sin-lema.svg"
+          width="237"
+          height="50"
+          alt="DiverMataró"
+          class="h-10 w-auto md:h-12"
         />
-        <!-- Título oculto visualmente pero presente para SEO -->
-        <span class="sr-only">{t('site.name')}</span>
         <div class="absolute -inset-2 rounded-lg bg-gradient-to-r from-primary-400/20 to-accent-400/20 opacity-0 blur-lg transition-opacity duration-300 group-hover:opacity-100"></div>
       </a>
 
