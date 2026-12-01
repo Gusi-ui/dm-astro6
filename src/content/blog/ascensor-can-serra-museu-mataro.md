@@ -145,6 +145,8 @@ Esperamos que esta denuncia sirva para impulsar una solución y que el ascensor 
 
 Porque la cultura debe ser de todos y todas. Y porque una sociedad que defiende los derechos debe empezar por garantizar que nadie se quede fuera.
 
+Por eso celebramos propuestas como la [visita guiada accesible a la Nau Gaudí](/blog/dia-internacional-discapacidad-mataro): la cultura accesible es posible cuando se piensa desde el principio.
+
 ### ¿Qué opinas de esta situación?
 
 Desde DiverMataró invitamos a la ciudadanía a reflexionar y a compartir esta reivindicación.

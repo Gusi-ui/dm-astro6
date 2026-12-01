@@ -2,7 +2,7 @@
 title: 'La Crispeta'
 description: 'Activitat lúdica que combina moviment i diversió per descobrir el món del circ a través del joc i la inclusió.'
 pubDate: 2025-09-03
-updatedDate: 2026-10-22
+updatedDate: 2026-12-01
 category: 'Actividades'
 heroImage: 'cloudinary:divermataro/blog/la-crispeta/La-Crispeta'
 esSlug: 'la-crispeta-circo-inclusivo'
@@ -41,3 +41,5 @@ Menors acompanyats d’una persona responsable.
     </svg>
   </a>
 </div>
+
+La Crispeta torna el divendres 4 de desembre del 2026 al Teatre del Cafè Nou amb «Circ amb tots els sentits», dins del [programa del Dia Internacional de les Persones amb Discapacitat a Mataró](/blog/dia-internacional-discapacidad-mataro).

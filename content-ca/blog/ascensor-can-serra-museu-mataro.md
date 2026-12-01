@@ -146,6 +146,8 @@ Esperem que aquesta denúncia serveixi per impulsar una solució i que l’ascen
 
 Perquè la cultura ha de ser de tothom. I perquè una societat que defensa els drets ha de començar per garantir que ningú no es quedi fora.
 
+Per això celebrem propostes com la [visita guiada accessible a la Nau Gaudí](/blog/dia-internacional-discapacidad-mataro): la cultura accessible és possible quan es pensa des del principi.
+
 ### Què en penses, d’aquesta situació?
 
 Des de DiverMataró convidem la ciutadania a reflexionar i a compartir aquesta reivindicació.
