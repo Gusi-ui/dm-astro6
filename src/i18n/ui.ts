@@ -29,7 +29,9 @@ export const ui = {
     'services.accessibility': 'Accesibilidad Universal',
     'services.innovation': 'Innovación Constante',
 
-    'footer.homeLink': 'Ir al inicio',
+    'site.logoHomeLink': 'DiverMataró, ir a la página de inicio',
+    'site.ogImageAlt': 'DiverMataró. Comprometidos con la diversidad. divermataro.org',
+
     'footer.mission':
       'Trabajamos de manera altruista y sin ánimo de lucro por una sociedad con accesibilidad universal, inclusión plena e integración real en Mataró.',
     'footer.follow': 'Síguenos',
@@ -86,7 +88,9 @@ export const ui = {
     'services.accessibility': 'Accessibilitat universal',
     'services.innovation': 'Innovació constant',
 
-    'footer.homeLink': 'Ves a l’inici',
+    'site.logoHomeLink': "DiverMataró, anar a la pàgina d'inici",
+    'site.ogImageAlt': 'DiverMataró. Compromesos amb la diversitat. divermataro.org',
+
     'footer.mission':
       'Treballem de manera altruista i sense ànim de lucre per una societat amb accessibilitat universal, inclusió plena i integració real a Mataró.',
     'footer.follow': 'Segueix-nos',
