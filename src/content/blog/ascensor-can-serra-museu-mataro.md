@@ -1,5 +1,6 @@
 ---
 title: 'Dos exposiciones por los derechos, una misma barrera: el ascensor de Can Serra sigue sin funcionar'
+seoTitle: 'Can Serra (Mataró): el ascensor sigue averiado'
 description: 'El Museu de Mataró acoge una exposición sobre las pioneras del feminismo, pero las personas con diversidad funcional física no pueden acceder a ella por un ascensor averiado desde hace dos años.'
 pubDate: 2026-10-20
 updatedDate: 2026-12-01

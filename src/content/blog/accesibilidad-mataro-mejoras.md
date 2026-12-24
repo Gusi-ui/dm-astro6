@@ -1,5 +1,6 @@
 ---
 title: 'Accesibilidad en Mataró: lo que hemos conseguido y lo que aún falta'
+seoTitle: 'Accesibilidad en Mataró: logros y barreras'
 description: "Accesibilidad en Mataró: qué hacemos en la Taula d'Accessibilitat, cómo logramos la rampa del BBVA y qué barreras nos quedan aún por eliminar."
 pubDate: 2026-11-02
 updatedDate: 2026-11-21

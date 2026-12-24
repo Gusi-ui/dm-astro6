@@ -1,5 +1,6 @@
 ---
 title: 'Viviendas para PMR (personas con movilidad reducida)'
+seoTitle: 'Viviendas para PMR: ¿son accesibles de verdad?'
 description: 'Análisis crítico sobre la accesibilidad en edificios supuestamente adaptados y la necesidad de invertir en una sociedad más inclusiva.'
 pubDate: 2024-03-15
 updatedDate: 2026-10-22

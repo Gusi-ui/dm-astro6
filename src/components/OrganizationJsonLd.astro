@@ -1,0 +1,7 @@
+---
+import { organization, website } from '../lib/organization';
+
+const jsonLd = { '@context': 'https://schema.org', '@graph': [organization, website] };
+---
+
+<script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

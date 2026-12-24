@@ -5,6 +5,8 @@ import { getAlternates, getLangFromUrl, ogLocales, useTranslations, type Lang } 
 
 interface Props {
   title: string;
+  /** Título al compartir en redes, si no es el de la pestaña */
+  socialTitle?: string;
   description?: string;
   ogImage?: string;
   ogImageAlt?: string;
@@ -25,6 +27,7 @@ const t = useTranslations(lang);
 
 const {
   title,
+  socialTitle = title,
   description = t('site.description'),
   ogImage,
   ogImageAlt,
@@ -125,7 +128,7 @@ const alternateLinks = alternates
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content={ogImage ? 'article' : 'website'} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={socialTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={resolvedOgImage} />
     {resolvedOgImageType && <meta property="og:image:type" content={resolvedOgImageType} />}
@@ -138,7 +141,7 @@ const alternateLinks = alternates
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content={canonicalUrl} />
-    <meta name="twitter:title" content={title} />
+    <meta name="twitter:title" content={socialTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={resolvedOgImage} />
     {resolvedOgImageAlt && <meta name="twitter:image:alt" content={resolvedOgImageAlt} />}

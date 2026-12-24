@@ -1,5 +1,6 @@
 ---
 title: 'Día Internacional de las Personas con Discapacidad en Mataró: programa de actividades 2026'
+seoTitle: 'Día de las Personas con Discapacidad en Mataró'
 description: 'Día Internacional de las Personas con Discapacidad en Mataró: visita accesible a la Nau Gaudí, circo, exposiciones y más. Fechas, lugares e inscripción.'
 pubDate: 2026-12-01
 heroImage: 'cloudinary:divermataro/blog/dia-internacional-discapacidad-mataro/portada-dia-internacional-discapacidad-mataro'

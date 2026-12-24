@@ -1,5 +1,6 @@
 ---
 title: 'Mapa accessible de Mataró: us presentem DiverMapa, per saber si hi podràs entrar abans de sortir de casa'
+seoTitle: 'DiverMapa, el mapa accessible de Mataró'
 description: 'Mapa accessible de Mataró: DiverMapa recull llocs comprovats en persona per DiverMataró per a cada perfil d’accessibilitat. Fes-lo servir i aporta’n.'
 pubDate: 2026-11-21
 updatedDate: 2026-11-23

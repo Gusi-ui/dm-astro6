@@ -1,5 +1,6 @@
 ---
 title: 'Parques infantiles accesibles en Mataró: un millón de euros y ningún columpio para una silla de ruedas'
+seoTitle: 'Parques infantiles accesibles en Mataró'
 description: 'Parques infantiles accesibles en Mataró: se renuevan 33 áreas con un millón de euros, pero lo anunciado no incluye columpios para silla de ruedas.'
 pubDate: 2026-10-27
 heroImage: 'cloudinary:divermataro/blog/parques-infantiles-accesibles-mataro/pancarta-parques-accesibles-divermataro'
