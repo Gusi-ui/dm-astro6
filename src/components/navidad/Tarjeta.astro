@@ -1,0 +1,30 @@
+---
+import { createTranslator, getLangFromUrl } from '../../i18n';
+import { home } from '../../i18n/home';
+import { ESTRELLA, esNavidad } from '../../lib/navidad';
+
+const t = createTranslator(home, getLangFromUrl(Astro.url));
+---
+
+{esNavidad() && (
+  <section class="solo-navidad bg-white pb-12 pt-8" aria-labelledby="navidad-titulo">
+    <div class="section-container">
+      <div class="mx-auto flex max-w-4xl flex-col items-center gap-6 rounded-3xl bg-gradient-to-br from-[#0b2f37] to-primary-900 p-8 text-center text-white shadow-xl sm:flex-row sm:text-left">
+        <svg
+          class="h-16 w-16 shrink-0 fill-amber-400"
+          viewBox="0 0 24 22"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d={ESTRELLA} />
+        </svg>
+        <div>
+          <h2 id="navidad-titulo" class="text-2xl font-bold sm:text-3xl">
+            {t('navidad.title')}
+          </h2>
+          <p class="mt-2 text-lg leading-relaxed">{t('navidad.text')}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+)}

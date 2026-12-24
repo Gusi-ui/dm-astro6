@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import OrganizationJsonLd from '../components/OrganizationJsonLd.astro';
 import Header from '../components/sections/Header.astro';
 import Hero from '../components/sections/Hero.astro';
+import Tarjeta from '../components/navidad/Tarjeta.astro';
 import Servicios from '../components/sections/Servicios.astro';
 import BlogPosts from '../components/sections/BlogPosts.astro';
 import Reivindicaciones from '../components/sections/Reivindicaciones.astro';
@@ -20,6 +21,7 @@ const t = createTranslator(home, 'es');
   <Header />
   <main id="main-content">
     <Hero />
+    <Tarjeta />
     <Servicios />
     <BlogPosts />
     <Reivindicaciones />

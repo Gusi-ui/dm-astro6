@@ -1,4 +1,6 @@
 ---
+import Guirnalda from '../navidad/Guirnalda.astro';
+import { ESTRELLA, esNavidad } from '../../lib/navidad';
 import {
   getAlternates,
   getLangFromUrl,
@@ -52,6 +54,19 @@ const switchHref = alternates?.[otherLang];
           alt="DiverMataró"
           class="h-10 w-auto md:h-12"
         />
+        {esNavidad() && (
+          <svg
+            class="solo-navidad absolute -top-2 left-1.5 h-5 w-5 md:left-2"
+            viewBox="0 0 24 22"
+            fill="#f5b52e"
+            stroke="#b45309"
+            stroke-width=".6"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d={ESTRELLA} />
+          </svg>
+        )}
         <div class="absolute -inset-2 rounded-lg bg-gradient-to-r from-primary-400/20 to-accent-400/20 opacity-0 blur-lg transition-opacity duration-300 group-hover:opacity-100"></div>
       </a>
 
@@ -247,6 +262,7 @@ const switchHref = alternates?.[otherLang];
       </ul>
     </div>
   </nav>
+  <Guirnalda />
 </header>
 
 <script>

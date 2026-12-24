@@ -60,6 +60,8 @@ export const ui = {
     'whatsapp.tooltip': '¿Hablamos?',
     'whatsapp.label': 'Contactar por WhatsApp',
 
+    'navidad.stop': 'Parar estrellas',
+
     'form.honeypot': 'No rellenes este campo',
 
     'services.badge': 'Nuestros Servicios',
@@ -118,6 +120,8 @@ export const ui = {
       'Hola, contacto des de la pàgina web de DiverMataró. Explica’ns què necessites.',
     'whatsapp.tooltip': 'En parlem?',
     'whatsapp.label': 'Contacta per WhatsApp',
+
+    'navidad.stop': 'Atura les estrelles',
 
     'form.honeypot': 'No omplis aquest camp',
 
