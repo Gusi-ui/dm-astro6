@@ -1,12 +1,27 @@
 ---
 title: 'Viviendas para PMR (personas con movilidad reducida)'
-seoTitle: 'Viviendas para PMR: ¿son accesibles de verdad?'
-description: 'Análisis crítico sobre la accesibilidad en edificios supuestamente adaptados y la necesidad de invertir en una sociedad más inclusiva.'
+seoTitle: 'Viviendas PMR: qué son y qué falla en ellas'
+description: 'Qué son las viviendas PMR, qué requisitos deben cumplir y cuántas se reservan por ley. Y qué falla, contado por quienes vivimos en ellas en Mataró.'
 pubDate: 2024-03-15
-updatedDate: 2026-10-22
+updatedDate: 2026-12-24
 category: 'Accesibilidad'
 heroImage: 'cloudinary:divermataro/blog/viviendas-pmr/viviendas-pmr'
 ---
+
+**Las viviendas PMR son viviendas pensadas para personas con movilidad reducida: sin escalones y con puertas, pasillos, baño y cocina que se puedan usar en silla de ruedas.** Pero de poco sirve un piso accesible si no se puede entrar ni salir del edificio. Lo sabemos porque vivimos en uno.
+
+## Qué son las viviendas PMR
+
+PMR son las siglas de «persona con movilidad reducida». La <a href="https://www.boe.es/eli/es-ct/l/2014/10/30/13/con" target="_blank" rel="noopener noreferrer">Ley 13/2014 de accesibilidad de Cataluña</a> llama así a quienes tienen limitada la capacidad de desplazarse o de interaccionar con el entorno con seguridad y autonomía a causa de una discapacidad física, sensorial o intelectual.
+
+«Vivienda PMR» es la forma habitual de llamarlas. La norma técnica estatal, el <a href="https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf" target="_blank" rel="noopener noreferrer">Código Técnico de la Edificación (DB-SUA)</a>, habla de «vivienda accesible para usuarios de silla de ruedas» y pide, entre otras cosas:
+
+- **Sin escalones** dentro de la vivienda.
+- **Pasillos** de al menos 1,10 m de ancho, con estrechamientos puntuales de 1 m.
+- **Puertas** con un paso libre de 0,80 m como mínimo.
+- **Espacio para girar** con la silla, un círculo de 1,50 m, en el vestíbulo, la estancia principal y los dormitorios.
+
+## Nuestro caso: un edificio para PMR que depende de un ascensor
 
 Estas viviendas están pensadas para PMR (personas con movilidad reducida), cuyo diseño debería garantizar la [vida independiente](/blog/la-vida-independiente) de sus residentes. Pues bien; la única manera para salir-entrar del edificio es un ascensor que; cuando se avería deja a las personas que viven en el edificio recluidas en nuestras viviendas o en la calle sin poder acceder.
 
@@ -83,5 +98,25 @@ Destinar dinero a ayudas para edificios con dificultades de accesibilidad es una
     style="width: 100%; height: auto; border-radius: 0.75rem;"
   />
 </div>
+
+## Preguntas frecuentes
+
+### ¿Qué significa PMR?
+
+Persona con movilidad reducida. Incluye a quienes usan silla de ruedas, pero también a otras personas que tienen dificultades para desplazarse.
+
+### ¿Qué es una entrada PMR?
+
+Es la entrada por la que puede pasar una persona con movilidad reducida, normalmente sin escalones o con rampa. A veces no es la puerta principal. Nosotros defendemos que todo el mundo pueda entrar por la misma puerta.
+
+### ¿Cuántas viviendas se reservan para personas con discapacidad?
+
+Como mínimo, el 4 % en los proyectos de vivienda protegida y en los que construyen, promueven o subvencionan las administraciones públicas, según el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a32" target="_blank" rel="noopener noreferrer">artículo 32 de la Ley General de derechos de las personas con discapacidad</a>. Las administraciones pueden aumentar ese porcentaje.
+
+### ¿Basta con que el piso sea accesible?
+
+No. También tienen que serlo la entrada, el ascensor y la acera. Si el ascensor se avería y no hay otra salida, quien va en silla de ruedas se queda en casa o en la calle.
+
+---
 
 Hemos explicado más casos como este en [Un cambio de miradas](/blog/un-cambio-de-miradas) y se los mostramos a los [regidores en nuestro paseo por Mataró](/blog/paseo-por-mataro-con-los-regidores). Si vives una situación parecida en tu edificio, en DiverMataró te ofrecemos [apoyo personalizado](/servicios/apoyo-personalizado).
