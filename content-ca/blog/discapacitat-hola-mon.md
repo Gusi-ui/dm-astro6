@@ -1,8 +1,9 @@
 ---
 title: 'Discapacitat. Hola, món!'
-description: 'DiverMataró arriba per promoure la igualtat i els drets de les persones amb diversitat funcional. Entenent conceptes clau.'
+seoTitle: 'Diversitat funcional i discapacitat: què són'
+description: 'Què és la diversitat funcional, d’on ve el terme i en què es diferencia de discapacitat i deficiència. T’ho expliquem des de DiverMataró.'
 pubDate: 2024-02-10
-updatedDate: 2026-11-21
+updatedDate: 2026-12-24
 category: 'Social'
 heroImage: 'cloudinary:divermataro/blog/discapacidad-hola-mundo/holamundo'
 esSlug: 'discapacidad-hola-mundo'
@@ -50,6 +51,14 @@ Hi ha diversos tipus de deficiència, i cadascun pot comportar una discapacitat:
 - **Intel·lectual o mental:** terme que s’utilitza quan una persona no té la capacitat d’aprendre al nivell esperat i de funcionar amb normalitat en la vida quotidiana. Un exemple seria la síndrome de Down.
 
 Aquestes diferències expliquen per què un mateix lloc pot ser accessible per a una persona i no per a una altra. A [DiverMapa, el nostre mapa accessible de Mataró](/blog/divermapa-mapa-accesible-mataro), cada lloc es valora per a quatre perfils: mobilitat, visual, auditiva i cognitiva.
+
+## Què és la diversitat funcional?
+
+**Diversitat funcional vol dir que una persona funciona de manera diferent de la majoria.** Per exemple, una persona sorda es comunica amb la vista i els signes, i una persona amb lesió medul·lar es desplaça en cadira de rodes. La funció és la mateixa; canvia la manera de fer-la.
+
+El terme va néixer el gener del 2005 al Foro de Vida Independiente, proposat per les mateixes persones amb diversitat funcional per substituir paraules negatives. Així ho explica el <a href="https://www.udc.es/export/sites/udc/ucatea/_galeria_down/varios/texto_definicion_diversidad_funcional.doc_2063069299.doc" target="_blank" rel="noopener noreferrer">text en què el Foro defineix la diversitat funcional</a> (en castellà). La idea de fons és que bona part del problema no és en la persona, sinó en un entorn que no la té en compte.
+
+A DiverMataró ho portem al nom: Associació Diversitat Funcional Mataró. També fem servir «discapacitat», perquè és la paraula de les lleis i la que més gent coneix.
 
 ## Discapacitat o diversitat funcional?
 

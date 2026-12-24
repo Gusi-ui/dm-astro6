@@ -1,8 +1,9 @@
 ---
 title: 'Discapacidad. Hola mundo!'
-description: 'DiverMataro llega para promover la igualdad y los derechos de las personas con Diversidad Funcional. Entendiendo conceptos clave.'
+seoTitle: 'Diversidad funcional y discapacidad: qué son'
+description: 'Qué es la diversidad funcional, de dónde viene el término y en qué se diferencia de discapacidad y deficiencia. Lo explicamos desde DiverMataró.'
 pubDate: 2024-02-10
-updatedDate: 2026-11-21
+updatedDate: 2026-12-24
 category: 'Social'
 heroImage: 'cloudinary:divermataro/blog/discapacidad-hola-mundo/holamundo'
 ---
@@ -49,6 +50,14 @@ Existen diversos tipos de deficiencia y cada uno de estos tipos de deficiencia p
 - **Intelectual o mental:** término utilizado cuando una persona no tiene la capacidad de aprender a niveles esperados y funcionar normalmente en la vida cotidiana. Un ejemplo sería el Síndrome de Down.
 
 Estas diferencias explican por qué un mismo sitio puede ser accesible para una persona y no para otra. En [DiverMapa, nuestro mapa accesible de Mataró](/blog/divermapa-mapa-accesible-mataro), cada sitio se valora para cuatro perfiles: movilidad, visual, auditiva y cognitiva.
+
+## ¿Qué es la diversidad funcional?
+
+**Diversidad funcional significa que una persona funciona de manera diferente a la mayoría.** Por ejemplo, una persona sorda se comunica con la vista y los signos, y una persona con lesión medular se desplaza en silla de ruedas. La función es la misma; cambia la manera de hacerla.
+
+El término nació en enero de 2005 en el Foro de Vida Independiente, propuesto por las propias personas con diversidad funcional para sustituir palabras negativas. Así lo explica el <a href="https://www.udc.es/export/sites/udc/ucatea/_galeria_down/varios/texto_definicion_diversidad_funcional.doc_2063069299.doc" target="_blank" rel="noopener noreferrer">texto en el que el Foro define la diversidad funcional</a>. La idea de fondo es que buena parte del problema no está en la persona, sino en un entorno que no la tiene en cuenta.
+
+En DiverMataró lo llevamos en el nombre: Asociación Diversidad Funcional Mataró. También usamos «discapacidad», porque es la palabra de las leyes y la que más gente conoce.
 
 ## ¿Discapacidad o Diversidad Funcional?
 

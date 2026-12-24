@@ -7,7 +7,7 @@ export const home = {
   es: {
     'page.title': 'Asociación Diversidad Funcional - Mataró',
     'page.description':
-      'Asociación de personas con diversidad funcional en Mataró. Defendemos la accesibilidad universal, denunciamos barreras y te acompañamos. Asociarse es gratis.',
+      'Asociación de personas con diversidad funcional (discapacidad) en Mataró. Defendemos la accesibilidad, denunciamos barreras y te acompañamos. Es gratis.',
 
     'navidad.badge': 'Felices fiestas de parte de DiverMataró',
     'navidad.title': 'Felices fiestas, sin barreras',
@@ -18,7 +18,7 @@ export const home = {
     'hero.title': 'Construyendo una Sociedad con',
     'hero.titleHighlight': 'Accesibilidad Universal',
     'hero.text':
-      'En DiverMataró trabajamos por la plena inclusión de las personas con diversidad funcional, promoviendo la accesibilidad universal y una sociedad sin barreras.',
+      'En DiverMataró trabajamos por la plena inclusión de las personas con diversidad funcional (discapacidad), promoviendo la accesibilidad universal y una sociedad sin barreras.',
     'hero.join': 'Únete a Nosotros',
     'hero.work': 'Descubre el Mapa Accesible',
     'hero.accessibility': 'Accesibilidad',
@@ -94,7 +94,7 @@ export const home = {
   ca: {
     'page.title': 'Associació Diversitat Funcional - Mataró',
     'page.description':
-      'A DiverMataró treballem per la plena inclusió de les persones amb diversitat funcional, promovent l’accessibilitat universal i una societat sense barreres.',
+      'Associació de persones amb diversitat funcional (discapacitat) a Mataró. Defensem l’accessibilitat, denunciem barreres i t’acompanyem. És gratis.',
 
     'navidad.badge': 'Bones festes de part de DiverMataró',
     'navidad.title': 'Bones festes, sense barreres',
@@ -105,7 +105,7 @@ export const home = {
     'hero.title': 'Construint una societat amb',
     'hero.titleHighlight': 'accessibilitat universal',
     'hero.text':
-      'A DiverMataró treballem per la plena inclusió de les persones amb diversitat funcional, promovent l’accessibilitat universal i una societat sense barreres.',
+      'A DiverMataró treballem per la plena inclusió de les persones amb diversitat funcional (discapacitat), promovent l’accessibilitat universal i una societat sense barreres.',
     'hero.join': 'Uneix-te a nosaltres',
     'hero.work': 'Descobreix el mapa accessible',
     'hero.accessibility': 'Accessibilitat',

@@ -7,13 +7,13 @@ export const asociacion = {
   es: {
     'page.title': 'Nuestra Asociación - Diversidad Funcional Mataró',
     'page.description':
-      'Conoce DiverMataró: desde 2019, una asociación sin ánimo de lucro que lucha en Mataró por los derechos de las personas con diversidad funcional.',
+      'DiverMataró: asociación sin ánimo de lucro que desde 2019 defiende en Mataró los derechos de las personas con diversidad funcional (discapacidad).',
 
     'hero.badge': 'Conócenos',
     'hero.title': 'Nuestra',
     'hero.titleHighlight': 'Asociación',
     'hero.text':
-      'Somos una asociación sin ánimo de lucro que lucha por los derechos de las personas con diversidad funcional y por una Mataró accesible para todos.',
+      'Somos una asociación sin ánimo de lucro que lucha por los derechos de las personas con diversidad funcional (discapacidad) y por una Mataró accesible para todos.',
     'hero.cta': 'Conoce nuestra historia',
 
     'history.badge': 'Nuestra trayectoria',
@@ -85,13 +85,13 @@ export const asociacion = {
   ca: {
     'page.title': 'La nostra associació - Diversitat Funcional Mataró',
     'page.description':
-      'Som una associació sense ànim de lucre que lluita pels drets de les persones amb diversitat funcional i per un Mataró accessible per a tothom.',
+      'DiverMataró: associació sense ànim de lucre que des del 2019 defensa a Mataró els drets de les persones amb diversitat funcional (discapacitat).',
 
     'hero.badge': 'Coneix-nos',
     'hero.title': 'La nostra',
     'hero.titleHighlight': 'associació',
     'hero.text':
-      'Som una associació sense ànim de lucre que lluita pels drets de les persones amb diversitat funcional i per un Mataró accessible per a tothom.',
+      'Som una associació sense ànim de lucre que lluita pels drets de les persones amb diversitat funcional (discapacitat) i per un Mataró accessible per a tothom.',
     'hero.cta': 'Coneix la nostra història',
 
     'history.badge': 'La nostra trajectòria',
