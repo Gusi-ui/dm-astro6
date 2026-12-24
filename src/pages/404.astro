@@ -2,14 +2,12 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/sections/Header.astro';
 import Footer from '../components/sections/Footer.astro';
-import { createTranslator, getLangFromUrl, langAttr, localizePath } from '../i18n';
+import { createTranslator, getLangFromUrl, localizePath } from '../i18n';
 import { notFound } from '../i18n/notFound';
 import { DIVERMAPA_URL } from '../lib/divermapa';
 
 const lang = getLangFromUrl(Astro.url);
 const t = createTranslator(notFound, lang);
-// Sin traducción, el texto está en castellano aunque la página cuelgue de /ca/
-const textLang = langAttr(notFound.ca.heading ? lang : 'es', lang);
 
 const links = [
   { href: localizePath('/blog', lang), label: t('blog') },
@@ -23,7 +21,6 @@ const links = [
   <main
     id="main-content"
     class="flex min-h-[70vh] items-center bg-gradient-to-br from-primary-50 to-accent-50 pb-16 pt-28"
-    lang={textLang}
   >
     <div class="section-container text-center">
       <p class="text-7xl font-bold text-primary-600 md:text-8xl" aria-hidden="true">
