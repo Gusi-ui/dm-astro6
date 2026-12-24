@@ -1,5 +1,6 @@
 ---
 title: "Parcs infantils accessibles a Mataró: un milió d'euros i cap gronxador per a una cadira de rodes"
+seoTitle: 'Parcs infantils accessibles a Mataró'
 description: "Parcs infantils accessibles a Mataró: es renoven 33 àrees amb un milió d'euros, però el que s'ha anunciat no inclou cap gronxador per a cadira de rodes."
 pubDate: 2026-10-27
 heroImage: 'cloudinary:divermataro/blog/parques-infantiles-accesibles-mataro/pancarta-parques-accesibles-divermataro'

@@ -1,5 +1,6 @@
 ---
 title: 'Moventis i DiverMataró: un compromís compartit'
+seoTitle: 'Moventis i el transport accessible a Mataró'
 description: 'Col·laboració per millorar l’accessibilitat del transport públic de Mataró i garantir la mobilitat de tothom.'
 pubDate: 2024-05-20
 updatedDate: 2026-10-24

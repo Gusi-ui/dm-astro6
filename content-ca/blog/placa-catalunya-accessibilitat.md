@@ -1,5 +1,6 @@
 ---
 title: 'Una rampa no és una ciutat: la reforma de la plaça de Catalunya de Mataró i l’accessibilitat que falta'
+seoTitle: 'Plaça de Catalunya (Mataró): és accessible?'
 description: 'Les obres a la plaça de Catalunya prometen accessibilitat i seguretat, però per a qui? Anàlisi del que la reforma resol, del que silencia i del pla municipal en revisió.'
 pubDate: 2026-06-06
 updatedDate: 2026-11-21

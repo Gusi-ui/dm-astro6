@@ -1,5 +1,6 @@
 ---
 title: 'Rua de Carnestoltes 2026 a Mataró: quan la inclusió ocupa la primera fila'
+seoTitle: 'Rua de Carnestoltes 2026 inclusiva a Mataró'
 description: 'Crònica inclusiva de la Rua de Carnestoltes 2026 a Mataró des de la mirada de DiverMataró.'
 pubDate: 2026-02-14
 updatedDate: 2026-10-24

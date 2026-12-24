@@ -1,5 +1,6 @@
 ---
 title: 'Habitatges per a PMR (persones amb mobilitat reduïda)'
+seoTitle: 'Habitatges per a PMR: són accessibles?'
 description: 'Anàlisi crítica de l’accessibilitat en edificis suposadament adaptats i de la necessitat d’invertir en una societat més inclusiva.'
 pubDate: 2024-03-15
 updatedDate: 2026-10-24
