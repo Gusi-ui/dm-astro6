@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import OrganizationJsonLd from '../../components/OrganizationJsonLd.astro';
 import Header from '../../components/sections/Header.astro';
 import Hero from '../../components/sections/Hero.astro';
 import Servicios from '../../components/sections/Servicios.astro';
@@ -14,7 +15,8 @@ import { home } from '../../i18n/home';
 const t = createTranslator(home, 'ca');
 ---
 
-<BaseLayout title={t('page.title')}>
+<BaseLayout title={t('page.title')} description={t('page.description')}>
+  <OrganizationJsonLd />
   <Header />
   <main id="main-content">
     <Hero />

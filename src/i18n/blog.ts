@@ -21,7 +21,6 @@ export const blog = {
     'index.story': '¿Tienes una historia que contar?',
     'index.contact': 'Contáctanos',
 
-    'post.titleSuffix': 'Blog Asociación Diversidad Funcional',
     'post.back': 'Volver al blog',
     'post.updated': 'Actualizado:',
     'post.share': 'Comparte este artículo',
@@ -72,7 +71,6 @@ export const blog = {
     'index.story': 'Tens una història per explicar?',
     'index.contact': 'Contacta’ns',
 
-    'post.titleSuffix': 'Blog Associació Diversitat Funcional',
     'post.back': 'Torna al blog',
     'post.updated': 'Actualitzat:',
     'post.share': 'Comparteix aquest article',

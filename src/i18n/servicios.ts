@@ -7,6 +7,8 @@ export const servicios = {
   'accesibilidad-universal': {
     es: {
       'page.title': 'Accesibilidad Universal - DiverMataró',
+      'page.description':
+        'Auditorías, asesoramiento a comercios y denuncias para eliminar barreras en Mataró: edificios, transporte, webs y comunicación accesibles para todas las personas.',
       'hero.title': 'Accesibilidad Universal',
       'hero.subtitle': 'Eliminando barreras para construir un mundo sin obstáculos',
       'intro.title': 'Un mundo accesible es un mundo mejor para todos',
@@ -35,6 +37,8 @@ export const servicios = {
     },
     ca: {
       'page.title': 'Accessibilitat universal - DiverMataró',
+      'page.description':
+        'A DiverMataró treballem perquè tots els espais, serveis i recursos estiguin dissenyats pensant en la diversitat de les persones.',
       'hero.title': 'Accessibilitat universal',
       'hero.subtitle': 'Eliminant barreres per construir un món sense obstacles',
       'intro.title': 'Un món accessible és un món millor per a tothom',
@@ -65,6 +69,8 @@ export const servicios = {
   'actos-reivindicativos': {
     es: {
       'page.title': 'Actos Reivindicativos - DiverMataró',
+      'page.description':
+        'Campañas, concentraciones y propuestas en Mataró para exigir transporte accesible, espacios sin barreras y que se cumpla la normativa de accesibilidad.',
       'hero.title': 'Actos Reivindicativos',
       'hero.subtitle': 'Alzamos la voz para defender nuestros derechos',
       'intro.title': 'Defendiendo nuestros derechos',
@@ -95,6 +101,8 @@ export const servicios = {
     },
     ca: {
       'page.title': 'Actes reivindicatius - DiverMataró',
+      'page.description':
+        'A DiverMataró organitzem esdeveniments i hi participem per conscienciar la societat i exigir canvis reals a les institucions.',
       'hero.title': 'Actes reivindicatius',
       'hero.subtitle': 'Alcem la veu per defensar els nostres drets',
       'intro.title': 'Defensant els nostres drets',
@@ -127,6 +135,8 @@ export const servicios = {
   'apoyo-personalizado': {
     es: {
       'page.title': 'Apoyo Personalizado - DiverMataró',
+      'page.description':
+        'Acompañamiento en Mataró para personas con diversidad funcional: trámites, ayudas y recursos, búsqueda de empleo y apoyo emocional y social.',
       'hero.title': 'Apoyo Personalizado',
       'hero.subtitle': 'Acompañamiento individualizado adaptado a tus necesidades',
       'intro.title': '¿Qué es el Apoyo Personalizado?',
@@ -156,6 +166,8 @@ export const servicios = {
     },
     ca: {
       'page.title': 'Suport personalitzat - DiverMataró',
+      'page.description':
+        'A DiverMataró entenem que cada persona és única, amb les seves pròpies necessitats, aspiracions i circumstàncies.',
       'hero.title': 'Suport personalitzat',
       'hero.subtitle': 'Acompanyament individualitzat adaptat a les teves necessitats',
       'intro.title': 'Què és el suport personalitzat?',
@@ -187,6 +199,8 @@ export const servicios = {
   'comunidad-inclusiva': {
     es: {
       'page.title': 'Comunidad Inclusiva - DiverMataró',
+      'page.description':
+        'Grupos de apoyo mutuo, ocio inclusivo, talleres y voluntariado en Mataró: espacios de encuentro donde todas las personas son bienvenidas.',
       'hero.title': 'Comunidad Inclusiva',
       'hero.subtitle': 'Espacios de encuentro donde todas las personas son bienvenidas',
       'intro.title': 'Construyendo una comunidad para todos',
@@ -215,6 +229,8 @@ export const servicios = {
     },
     ca: {
       'page.title': 'Comunitat inclusiva - DiverMataró',
+      'page.description':
+        'A DiverMataró creiem que la veritable inclusió es construeix des de la comunitat.',
       'hero.title': 'Comunitat inclusiva',
       'hero.subtitle': 'Espais de trobada on totes les persones són benvingudes',
       'intro.title': 'Construint una comunitat per a tothom',
@@ -245,6 +261,8 @@ export const servicios = {
   'innovacion-constante': {
     es: {
       'page.title': 'Innovación Constante - DiverMataró',
+      'page.description':
+        'Tecnologías asistivas, inteligencia artificial y lectura fácil: así explora DiverMataró nuevas formas de mejorar la vida de las personas con diversidad funcional.',
       'hero.title': 'Innovación Constante',
       'hero.subtitle': 'Buscando nuevas formas de mejorar la calidad de vida',
       'intro.title': 'Innovando para incluir',
@@ -274,6 +292,8 @@ export const servicios = {
     },
     ca: {
       'page.title': 'Innovació constant - DiverMataró',
+      'page.description':
+        'A DiverMataró explorem constantment noves tecnologies, metodologies i enfocaments que millorin la qualitat de vida de les persones amb diversitat funcional.',
       'hero.title': 'Innovació constant',
       'hero.subtitle': 'Buscant noves maneres de millorar la qualitat de vida',
       'intro.title': 'Innovant per incloure',
@@ -303,6 +323,8 @@ export const servicios = {
   'reconocimiento-social': {
     es: {
       'page.title': 'Reconocimiento Social - DiverMataró',
+      'page.description':
+        'Charlas en centros educativos y empresas, presencia en medios y diálogo para cambiar en Mataró la mirada sobre las personas con diversidad funcional.',
       'hero.title': 'Reconocimiento Social',
       'hero.subtitle': 'Cambiando la percepción social de la diversidad funcional',
       'intro.title': 'Transformando miradas, construyendo respeto',
@@ -334,6 +356,8 @@ export const servicios = {
     },
     ca: {
       'page.title': 'Reconeixement social - DiverMataró',
+      'page.description':
+        'Treballem per canviar la percepció que la societat té de les persones amb diversitat funcional, promovent una imatge positiva, realista i allunyada dels estereotips.',
       'hero.title': 'Reconeixement social',
       'hero.subtitle': 'Canviant la percepció social de la diversitat funcional',
       'intro.title': 'Transformant mirades, construint respecte',

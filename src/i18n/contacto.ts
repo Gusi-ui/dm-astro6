@@ -6,6 +6,8 @@
 export const contacto = {
   es: {
     'page.title': 'Contacto - Diversidad Funcional Mataró',
+    'page.description':
+      'Contacta con DiverMataró por formulario, correo o WhatsApp: consultas, denuncias de barreras de accesibilidad en Mataró y propuestas de colaboración.',
 
     'hero.badge': 'Estamos aquí para ayudarte',
     'hero.titleHighlight': 'Contacta',
@@ -51,6 +53,8 @@ export const contacto = {
   },
   ca: {
     'page.title': 'Contacte - Diversitat Funcional Mataró',
+    'page.description':
+      'Pots contactar amb nosaltres per qualsevol d’aquests mitjans. Et respondrem al més aviat possible.',
 
     'hero.badge': 'Som aquí per ajudar-te',
     'hero.titleHighlight': 'Contacta',

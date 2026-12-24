@@ -4,6 +4,9 @@ import { z } from 'astro/zod';
 
 const postSchema = z.object({
   title: z.string(),
+  // Título para Google (pestaña y resultados), si el del artículo es demasiado largo:
+  // hasta 46 caracteres, porque se le añade « | DiverMataró».
+  seoTitle: z.string().max(46).optional(),
   description: z.string(),
   pubDate: z.coerce.date(),
   updatedDate: z.coerce.date().optional(),

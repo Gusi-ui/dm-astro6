@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/sections/Header.astro';
+import Footer from '../components/sections/Footer.astro';
+import { createTranslator, getLangFromUrl, langAttr, localizePath } from '../i18n';
+import { notFound } from '../i18n/notFound';
+import { DIVERMAPA_URL } from '../lib/divermapa';
+
+const lang = getLangFromUrl(Astro.url);
+const t = createTranslator(notFound, lang);
+// Sin traducción, el texto está en castellano aunque la página cuelgue de /ca/
+const textLang = langAttr(notFound.ca.heading ? lang : 'es', lang);
+
+const links = [
+  { href: localizePath('/blog', lang), label: t('blog') },
+  { href: DIVERMAPA_URL[lang], label: t('map') },
+  { href: localizePath('/contacto', lang), label: t('contact') },
+];
+---
+
+<BaseLayout title={t('title')} description={t('description')} noindex>
+  <Header />
+  <main
+    id="main-content"
+    class="flex min-h-[70vh] items-center bg-gradient-to-br from-primary-50 to-accent-50 pb-16 pt-28"
+    lang={textLang}
+  >
+    <div class="section-container text-center">
+      <p class="text-7xl font-bold text-primary-600 md:text-8xl" aria-hidden="true">
+        404
+      </p>
+      <h1 class="mt-4 text-3xl font-bold text-gray-900 md:text-5xl">{t('heading')}</h1>
+      <p class="mx-auto mt-4 max-w-xl text-lg text-gray-700">{t('text')}</p>
+      <a
+        href={localizePath('/', lang)}
+        class="mt-8 inline-flex items-center justify-center rounded-2xl bg-primary-600 px-8 py-4 font-bold text-white shadow-lg hover:bg-primary-700"
+      >
+        {t('home')}
+      </a>
+      <ul class="mt-8 flex flex-wrap justify-center gap-x-8 gap-y-4">
+        {links.map(({ href, label }) => (
+          <li>
+            <a
+              href={href}
+              class="inline-block py-2 font-semibold text-primary-700 underline underline-offset-4 hover:text-primary-900"
+            >
+              {label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </main>
+  <Footer />
+</BaseLayout>
