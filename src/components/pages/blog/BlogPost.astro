@@ -11,6 +11,7 @@ import {
 } from '../../../lib/cloudinary';
 import { transformCloudinaryHtml } from '../../../lib/cloudinary-html';
 import { transformYouTubeHtml } from '../../../lib/youtube-html';
+import { organizationRef } from '../../../lib/organization';
 import { getSocialImageMeta } from '../../../lib/getSocialImage';
 import {
   blogPath,
@@ -64,18 +65,6 @@ const socialImageMeta = getSocialImageMeta(post.data.heroImage);
 
 // Datos estructurados para Google: el artículo y su ruta de navegación
 const siteUrl = Astro.site?.href ?? 'https://divermataro.org/';
-const organization = {
-  '@type': 'Organization',
-  name: 'DiverMataró',
-  alternateName: 'Asociación Diversidad Funcional Mataró',
-  url: new URL('/', siteUrl).href,
-  logo: {
-    '@type': 'ImageObject',
-    url: new URL('/icon-512.png', siteUrl).href,
-    width: 512,
-    height: 512,
-  },
-};
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -87,8 +76,8 @@ const jsonLd = [
     datePublished: post.data.pubDate.toISOString(),
     dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
     ...(post.data.category && { articleSection: post.data.category }),
-    author: organization,
-    publisher: organization,
+    author: organizationRef,
+    publisher: organizationRef,
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
   },
   {
@@ -142,7 +131,8 @@ const relatedPosts = allPosts
 ---
 
 <BaseLayout
-  title={`${post.data.title} - ${t('post.titleSuffix')}`}
+  title={`${post.data.seoTitle ?? post.data.title} | DiverMataró`}
+  socialTitle={post.data.title}
   description={post.data.description}
   ogImage={socialImageMeta.src}
   ogImageAlt={post.data.title}

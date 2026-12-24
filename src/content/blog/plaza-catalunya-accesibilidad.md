@@ -1,5 +1,6 @@
 ---
 title: 'Una rampa no es una ciudad: la reforma de la Plaza de Cataluña de Mataró y la accesibilidad que falta'
+seoTitle: 'Plaza de Cataluña, Mataró: ¿reforma accesible?'
 description: 'Las obras en la Plaza de Cataluña prometen accesibilidad y seguridad, pero ¿para quién? Análisis de lo que la reforma resuelve, lo que silencia y el plan municipal en revisión.'
 pubDate: 2026-06-06
 updatedDate: 2026-11-21

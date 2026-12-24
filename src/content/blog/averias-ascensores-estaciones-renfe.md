@@ -1,5 +1,6 @@
 ---
 title: 'Averías en los ascensores de las estaciones de Renfe'
+seoTitle: 'Ascensores averiados en estaciones de Renfe'
 description: 'Denuncia sobre el mal estado de los ascensores en las estaciones de Rodalies y la respuesta de Renfe.'
 pubDate: 2020-11-18
 updatedDate: 2026-10-24

@@ -1,5 +1,6 @@
 ---
 title: 'La Crispeta'
+seoTitle: 'La Crispeta: circo inclusivo en Mataró'
 description: 'Actividad lúdica que combina movimiento y diversión para descubrir el mundo del circo a través del juego y la inclusión.'
 pubDate: 2025-09-03
 updatedDate: 2026-12-01
