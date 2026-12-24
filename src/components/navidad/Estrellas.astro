@@ -1,0 +1,140 @@
+---
+import { getLangFromUrl, useTranslations } from '../../i18n';
+import { esNavidad } from '../../lib/navidad';
+
+const t = useTranslations(getLangFromUrl(Astro.url));
+---
+
+{esNavidad() && (
+  <div class="solo-navidad estrellas print:hidden" data-estrellas>
+    <canvas class="pointer-events-none fixed inset-0 z-40 h-full w-full" aria-hidden="true" />
+    <button
+      type="button"
+      aria-pressed="false"
+      class="group fixed bottom-5 left-4 z-40 flex min-h-12 min-w-12 items-center justify-center gap-2 rounded-full border border-primary-200 bg-white px-4 text-sm font-semibold text-primary-900 shadow-lg hover:bg-primary-50"
+    >
+      <svg class="h-4 w-4 fill-current" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+        <path class="group-aria-pressed:hidden" d="M3 2h4v12H3zM9 2h4v12H9z" />
+        <path class="hidden group-aria-pressed:block" d="M4 2l10 6-10 6z" />
+      </svg>
+      <span class="group-aria-pressed:sr-only">{t('navidad.stop')}</span>
+    </button>
+  </div>
+)}
+
+<style>
+  /* Quien pide menos movimiento no ve estrellas cayendo, así que tampoco el botón */
+  @media (prefers-reduced-motion: reduce) {
+    .estrellas {
+      display: none !important;
+    }
+  }
+</style>
+
+<script>
+  const CLAVE = 'dm-estrellas';
+  const COLORES = ['#ffffff', '#fbbf24', '#e8782e', '#2a9d8f', '#5cc8b8'];
+  const PUNTAS = 8;
+
+  const caja = document.querySelector<HTMLElement>('[data-estrellas]');
+  const lienzo = caja?.querySelector('canvas');
+  const boton = caja?.querySelector('button');
+  const ctx = lienzo?.getContext('2d');
+  const menosMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  if (
+    lienzo &&
+    boton &&
+    ctx &&
+    document.documentElement.classList.contains('navidad') // fuera de fechas, nada
+  ) {
+    let ancho = 0;
+    let alto = 0;
+    let anterior = 0;
+    let fotograma = 0;
+    let parado = false;
+    try {
+      parado = localStorage.getItem(CLAVE) === 'no';
+    } catch {
+      // Sin almacenamiento: se empieza con las estrellas en marcha
+    }
+
+    const ajustar = () => {
+      const densidad = Math.min(window.devicePixelRatio || 1, 2);
+      ancho = window.innerWidth;
+      alto = window.innerHeight;
+      lienzo.width = ancho * densidad;
+      lienzo.height = alto * densidad;
+      ctx.setTransform(densidad, 0, 0, densidad, 0, 0);
+    };
+    ajustar();
+
+    const estrellas = Array.from({ length: Math.round(Math.min(45, ancho / 26)) }, () => ({
+      x: Math.random() * ancho,
+      y: Math.random() * alto,
+      radio: 3 + Math.random() * 6,
+      caida: 14 + Math.random() * 26, // píxeles por segundo
+      fase: Math.random() * Math.PI * 2,
+      vaiven: 0.3 + Math.random() * 0.6,
+      giro: Math.random() * Math.PI,
+      color: COLORES[Math.floor(Math.random() * COLORES.length)],
+    }));
+
+    const dibujar = (ahora: number) => {
+      const paso = Math.min(0.05, (ahora - anterior) / 1000);
+      anterior = ahora;
+      ctx.clearRect(0, 0, ancho, alto);
+      for (const e of estrellas) {
+        e.y += e.caida * paso;
+        e.fase += e.vaiven * paso;
+        e.giro += 0.4 * paso;
+        if (e.y > alto + 12) {
+          e.y = -12;
+          e.x = Math.random() * ancho;
+        }
+        ctx.save();
+        ctx.translate(e.x + Math.sin(e.fase) * 18, e.y);
+        ctx.rotate(e.giro);
+        ctx.globalAlpha = 0.65 + 0.25 * Math.sin(e.fase * 2);
+        ctx.fillStyle = e.color;
+        ctx.strokeStyle = 'rgb(12 74 110 / 0.35)'; // para que las blancas se vean sobre blanco
+        ctx.lineWidth = 0.6;
+        ctx.beginPath();
+        for (let i = 0; i < PUNTAS; i++) {
+          const r = i % 2 ? e.radio * 0.36 : e.radio;
+          const angulo = (i * Math.PI * 2) / PUNTAS;
+          ctx.lineTo(Math.cos(angulo) * r, Math.sin(angulo) * r);
+        }
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+      }
+      fotograma = requestAnimationFrame(dibujar);
+    };
+
+    const actualizar = () => {
+      cancelAnimationFrame(fotograma);
+      boton.setAttribute('aria-pressed', String(parado));
+      if (parado || menosMovimiento.matches) {
+        ctx.clearRect(0, 0, ancho, alto);
+        return;
+      }
+      anterior = performance.now();
+      fotograma = requestAnimationFrame(dibujar);
+    };
+
+    boton.addEventListener('click', () => {
+      parado = !parado;
+      try {
+        localStorage.setItem(CLAVE, parado ? 'no' : 'si');
+      } catch {
+        // Sin almacenamiento: vale solo para esta página
+      }
+      actualizar();
+    });
+    window.addEventListener('resize', ajustar);
+    menosMovimiento.addEventListener('change', actualizar);
+    actualizar();
+  }
+</script>

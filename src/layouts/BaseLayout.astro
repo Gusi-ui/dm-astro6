@@ -1,6 +1,8 @@
 ---
 import '../styles/global.css';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
+import Estrellas from '../components/navidad/Estrellas.astro';
+import { NAVIDAD_FIN } from '../lib/navidad';
 import { getAlternates, getLangFromUrl, ogLocales, useTranslations, type Lang } from '../i18n';
 
 interface Props {
@@ -109,6 +111,10 @@ const alternateLinks = alternates
         }
       </script>
     }
+    {/* Detalles de Navidad: visibles solo hasta la fecha de fin (ver lib/navidad.ts) */}
+    <script is:inline define:vars={{ NAVIDAD_FIN }}>
+      if (Date.now() < NAVIDAD_FIN) document.documentElement.classList.add('navidad');
+    </script>
     <meta name="description" content={description} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
@@ -250,12 +256,20 @@ const alternateLinks = alternates
 
     <slot />
 
+    <Estrellas />
+
     <!-- Botón flotante de WhatsApp -->
     <WhatsAppButton />
   </body>
 </html>
 
 <style is:global>
+  /* Navidad: la clase la pone el script del <head> */
+  html:not(.navidad) .solo-navidad,
+  html.navidad .sin-navidad {
+    display: none;
+  }
+
   /* Skip link utility */
   .sr-only {
     position: absolute;

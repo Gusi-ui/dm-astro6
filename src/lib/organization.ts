@@ -40,7 +40,11 @@ export const organization = {
     addressCountry: 'ES',
   },
   areaServed: { '@type': 'City', name: 'Mataró' },
-  sameAs: ['https://www.instagram.com/divermataro/', 'https://www.youtube.com/@divermataro'],
+  sameAs: [
+    'https://www.facebook.com/groups/divermataro',
+    'https://www.instagram.com/divermataro/',
+    'https://www.youtube.com/@divermataro',
+  ],
 };
 
 /** El sitio: Google toma de aquí el nombre que muestra en los resultados */
