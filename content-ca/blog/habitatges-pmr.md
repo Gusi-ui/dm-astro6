@@ -1,13 +1,28 @@
 ---
 title: 'Habitatges per a PMR (persones amb mobilitat reduïda)'
-seoTitle: 'Habitatges per a PMR: són accessibles?'
-description: 'Anàlisi crítica de l’accessibilitat en edificis suposadament adaptats i de la necessitat d’invertir en una societat més inclusiva.'
+seoTitle: 'Habitatges PMR: què són i què hi falla'
+description: 'Què són els habitatges PMR, quins requisits han de complir i quants se’n reserven per llei. I què hi falla, explicat per qui hi vivim a Mataró.'
 pubDate: 2024-03-15
-updatedDate: 2026-10-24
+updatedDate: 2026-12-24
 category: 'Accesibilidad'
 heroImage: 'cloudinary:divermataro/blog/viviendas-pmr/viviendas-pmr'
 esSlug: 'viviendas-pmr'
 ---
+
+**Els habitatges PMR són habitatges pensats per a persones amb mobilitat reduïda: sense graons i amb portes, passadissos, bany i cuina que es puguin fer servir en cadira de rodes.** Però de poc serveix un pis accessible si no es pot entrar ni sortir de l’edifici. Ho sabem perquè vivim en un.
+
+## Què són els habitatges PMR
+
+PMR són les sigles de «persona amb mobilitat reduïda». La <a href="https://www.boe.es/eli/es-ct/l/2014/10/30/13/con" target="_blank" rel="noopener noreferrer">Llei 13/2014 d’accessibilitat de Catalunya</a> anomena així les persones que tenen limitada la capacitat de desplaçar-se o d’interaccionar amb l’entorn amb seguretat i autonomia a causa d’una discapacitat física, sensorial o intel·lectual.
+
+«Habitatge PMR» és la manera habitual d’anomenar-los. La norma tècnica estatal, el <a href="https://www.codigotecnico.org/pdf/Documentos/SUA/DBSUA.pdf" target="_blank" rel="noopener noreferrer">Codi tècnic de l’edificació (DB-SUA)</a>, parla d’«habitatge accessible per a usuaris de cadira de rodes» i demana, entre altres coses:
+
+- **Sense graons** dins de l’habitatge.
+- **Passadissos** d’almenys 1,10 m d’amplada, amb estrenyiments puntuals d’1 m.
+- **Portes** amb un pas lliure de 0,80 m com a mínim.
+- **Espai per girar** amb la cadira, un cercle d’1,50 m, al vestíbul, l’estança principal i els dormitoris.
+
+## El nostre cas: un edifici per a PMR que depèn d’un ascensor
 
 Aquests habitatges estan pensats per a PMR (persones amb mobilitat reduïda), i el seu disseny hauria de garantir la [vida independent](/blog/la-vida-independiente) de les persones que hi viuen. Doncs bé: l’única manera de sortir i entrar de l’edifici és un ascensor que, quan s’avaria, deixa les persones que hi vivim tancades als nostres habitatges o al carrer sense poder accedir-hi.
 
@@ -84,5 +99,25 @@ Destinar diners a ajuts per als edificis amb dificultats d’accessibilitat és 
     style="width: 100%; height: auto; border-radius: 0.75rem;"
   />
 </div>
+
+## Preguntes freqüents
+
+### Què vol dir PMR?
+
+Persona amb mobilitat reduïda. Inclou qui fa servir cadira de rodes, però també altres persones que tenen dificultats per desplaçar-se.
+
+### Què és una entrada PMR?
+
+És l’entrada per on pot passar una persona amb mobilitat reduïda, normalment sense graons o amb rampa. De vegades no és la porta principal. Nosaltres defensem que tothom pugui entrar per la mateixa porta.
+
+### Quants habitatges es reserven per a persones amb discapacitat?
+
+Com a mínim, el 4 % en els projectes d’habitatge protegit i en els que construeixen, promouen o subvencionen les administracions públiques, segons l’<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a32" target="_blank" rel="noopener noreferrer">article 32 de la Llei general de drets de les persones amb discapacitat</a>. Les administracions poden augmentar aquest percentatge.
+
+### N’hi ha prou que el pis sigui accessible?
+
+No. També ho han de ser l’entrada, l’ascensor i la vorera. Si l’ascensor s’avaria i no hi ha cap altra sortida, qui va en cadira de rodes es queda a casa o al carrer.
+
+---
 
 Hem explicat més casos com aquest a [Un canvi de mirades](/blog/un-cambio-de-miradas) i els vam mostrar als [regidors en el nostre passeig per Mataró](/blog/paseo-por-mataro-con-los-regidores). Si vius una situació semblant al teu edifici, a DiverMataró t’oferim [suport personalitzat](/servicios/apoyo-personalizado).
