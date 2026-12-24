@@ -9,6 +9,11 @@ export const home = {
     'page.description':
       'Asociación de personas con diversidad funcional en Mataró. Defendemos la accesibilidad universal, denunciamos barreras y te acompañamos. Asociarse es gratis.',
 
+    'navidad.badge': 'Felices fiestas de parte de DiverMataró',
+    'navidad.title': 'Felices fiestas, sin barreras',
+    'navidad.text':
+      'Nuestro deseo para 2027: un Mataró donde todas las personas puedan entrar, participar y celebrar.',
+
     'hero.badge': 'Comprometidos con la diversidad',
     'hero.title': 'Construyendo una Sociedad con',
     'hero.titleHighlight': 'Accesibilidad Universal',
@@ -90,6 +95,11 @@ export const home = {
     'page.title': 'Associació Diversitat Funcional - Mataró',
     'page.description':
       'A DiverMataró treballem per la plena inclusió de les persones amb diversitat funcional, promovent l’accessibilitat universal i una societat sense barreres.',
+
+    'navidad.badge': 'Bones festes de part de DiverMataró',
+    'navidad.title': 'Bones festes, sense barreres',
+    'navidad.text':
+      'El nostre desig per al 2027: un Mataró on totes les persones puguin entrar, participar i celebrar.',
 
     'hero.badge': 'Compromesos amb la diversitat',
     'hero.title': 'Construint una societat amb',
